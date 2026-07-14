@@ -417,12 +417,12 @@ GoldenrodGymGuideText:
 	cont "master of NORMAL-"
 	cont "type #MON."
 
-	para "Be cautious of"
-	line "her cute team."
+	para "But recently she"
+	line "took a liking to"
+	cont "FAIRIES too!"
 
-	para "That little teddy"
-	line "bear of hers might"
-	cont "be adorable,"
+	para "Her teddy bear"
+	line "might look nice,"
 	
 	para "but I've seen it"
 	line "shatter rocks."
